@@ -13,7 +13,7 @@ Welcome to my Arduino learning repository.
 - Learn Arduino Programming
 - Build Electronic Projects
 - Learn Git & GitHub
-- Create a Professional Portfolio
+- Create a Professional Portfolio 
 
 ## Projects
 
